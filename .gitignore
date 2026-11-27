@@ -1,0 +1,5 @@
+dados/originais/*.parquet
+dados/preparados/
+.venv/
+__pycache__/
+artefatos/
